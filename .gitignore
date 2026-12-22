@@ -1,0 +1,4 @@
+*.wav
+*.zip
+*.bin
+__pycache__/
