@@ -94,7 +94,7 @@ This builds on work by others in the volca modding community:
 - Tools: [Capstone](https://www.capstone-engine.org/), [Keystone](https://www.keystone-engine.org/),
   [Unicorn](https://www.unicorn-engine.org/).
 
-Reverse engineering and patches by Chris Boshuizen, with Claude (Anthropic).
+Reverse engineering and patches by cboshuizen, with Claude (Anthropic).
 
 ## License
 
